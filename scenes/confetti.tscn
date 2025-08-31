@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3 uid="uid://ck7nn2kxx3tei"]
+
+[sub_resource type="Gradient" id="Gradient_y32ns"]
+offsets = PackedFloat32Array(0, 0.203333, 0.403333, 0.663333)
+colors = PackedColorArray(0.843137, 0.372549, 0.819608, 1, 0.955643, 0.594913, 0.217612, 1, 2.21401e-06, 0.599394, 0.618639, 1, 0.962546, 0.962546, 0.962546, 1)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="."]
+position = Vector2(1687, 661)
+emitting = false
+amount = 200
+lifetime = 4.0
+one_shot = true
+speed_scale = 0.9
+explosiveness = 0.55
+randomness = 0.24
+emission_shape = 1
+emission_sphere_radius = 1.0
+spread = 180.0
+gravity = Vector2(0, 200)
+initial_velocity_min = 100.0
+initial_velocity_max = 250.0
+angular_velocity_min = -90.0
+angular_velocity_max = 90.0
+scale_amount_min = 5.0
+scale_amount_max = 5.0
+color_ramp = SubResource("Gradient_y32ns")
